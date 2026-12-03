@@ -22,13 +22,13 @@
     <text class="k" x="0" y="0">PUBLIC REPOS</text><text class="v" x="0" y="36">12</text>
   </g>
   <g transform="translate(240 44)">
-    <text class="k" x="0" y="0">STARS EARNED</text><text class="v" x="0" y="36">8</text>
+    <text class="k" x="0" y="0">LANGUAGES</text><text class="v" x="0" y="36">6</text>
   </g>
   <g transform="translate(440 44)">
     <text class="k" x="0" y="0">FOLLOWERS</text><text class="v" x="0" y="36">2</text>
   </g>
   <g transform="translate(640 44)">
-    <text class="k" x="0" y="0">SINCE</text><text class="v" x="0" y="36">2026</text>
+    <text class="k" x="0" y="0">BUILDING SINCE</text><text class="v" x="0" y="36">2026</text>
   </g>
 
   <line x1="40" y1="100" x2="860" y2="100" stroke="#1E293B"/>
