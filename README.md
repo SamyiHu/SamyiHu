@@ -5,8 +5,9 @@
 </div>
 
 <p align="center">
-  <sub>small tools that outlive the demo · stdlib before dependencies · no silent corruption</sub><br/>
-  <sub>a failed call is an error, never a cheerful string · every write leaves a way back</sub>
+  <b>Build for the second year, not the second demo.</b><br/>
+  <i>Anyone can make the happy path work — character is what a tool does when the write fails.</i><br/>
+  <i>A tool that hides its failures is a tool that lies.</i>
 </p>
 
 <p align="center">
