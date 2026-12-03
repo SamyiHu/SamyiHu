@@ -5,9 +5,9 @@
 </div>
 
 <p align="center">
-  <b>Mostly I delete repetitive work.</b><br/>
-  <i>The tools are small on purpose: one job, done the same way every time, and a refusal when the request is wrong.</i><br/>
-  <i>It is not much. It adds up — an hour here, an hour there, given back to whoever is doing the thinking.</i>
+  <b>Currently exploring where AI meets hardware.</b><br/>
+  <i>Small experiments — an agent that reads a register map, a tool that hands an hour back.</i><br/>
+  <i>Nothing finished, nothing wasted; the point is to keep the loop short enough to learn from.</i>
 </p>
 
 <p align="center">
