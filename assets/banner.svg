@@ -10,7 +10,7 @@
       <stop offset="100%" stop-color="#C7D2FE"/>
     </linearGradient>
     <filter id="glow" x="-30%" y="-30%" width="160%" height="160%">
-      <feGaussianBlur stdDeviation="6" result="b"/>
+      <feGaussianBlur stdDeviation="3" result="b"/>
       <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
     </filter>
     <style>
@@ -19,9 +19,12 @@
            stroke-dasharray: 10 8; animation: flow 3.2s linear infinite; }
       .p { fill: #A5B4FC; }
       @keyframes flow { to { stroke-dashoffset: -36; } }
-      @keyframes rise { from { opacity: 0; transform: translateY(10px); } to { opacity: 1; transform: none; } }
-      .t1 { animation: rise .9s ease-out both; }
-      .t2 { animation: rise .9s ease-out .15s both; }
+      /* Only opacity/translate on groups that carry NO transform attribute: a CSS
+         transform overrides the SVG transform attribute, which would park the
+         diagram on top of the name. */
+      @keyframes rise { from { opacity: 0; } to { opacity: 1; } }
+      .t1 { animation: rise .8s ease-out both; }
+      .t2 { animation: rise 1s ease-out .2s both; }
       @media (prefers-reduced-motion: reduce) { .c { animation: none } .t1, .t2 { animation: none } }
     </style>
   </defs>
@@ -41,20 +44,22 @@
           font-size="16" fill="#A5B4FC" letter-spacing="3">PYTHON · C · TYPESCRIPT · POWERSHELL</text>
   </g>
 
-  <g transform="translate(880 46)" class="t2">
-    <rect class="n" x="0"   y="10" width="96" height="40" rx="10"/>
-    <rect class="n" x="150" y="80" width="96" height="40" rx="10"/>
-    <rect class="n" x="0"  y="110" width="96" height="40" rx="10"/>
-    <path class="c" d="M96 30 H123 V100 H150"/>
-    <path class="c" d="M96 130 H123 V100"/>
-    <circle class="p" cx="96" cy="30" r="4"/>
-    <circle class="p" cx="150" cy="100" r="4"/>
-    <circle class="p" cx="96" cy="130" r="4"/>
-    <text x="48"  y="35" text-anchor="middle" font-family="JetBrains Mono, Consolas, monospace"
+  <!-- the little flow: .vsdx -> agent -> svg, absolute coordinates so no CSS
+       transform can move it onto the title -->
+  <g class="t2">
+    <rect class="n" x="880" y="56"  width="96" height="40" rx="10"/>
+    <rect class="n" x="1030" y="126" width="96" height="40" rx="10"/>
+    <rect class="n" x="880" y="156" width="96" height="40" rx="10"/>
+    <path class="c" d="M976 76 H1003 V146 H1030"/>
+    <path class="c" d="M976 176 H1003 V146"/>
+    <circle class="p" cx="976" cy="76" r="4"/>
+    <circle class="p" cx="1030" cy="146" r="4"/>
+    <circle class="p" cx="976" cy="176" r="4"/>
+    <text x="928"  y="81"  text-anchor="middle" font-family="JetBrains Mono, Consolas, monospace"
           font-size="12" fill="#E0E7FF">.vsdx</text>
-    <text x="198" y="105" text-anchor="middle" font-family="JetBrains Mono, Consolas, monospace"
+    <text x="1078" y="151" text-anchor="middle" font-family="JetBrains Mono, Consolas, monospace"
           font-size="12" fill="#E0E7FF">agent</text>
-    <text x="48"  y="135" text-anchor="middle" font-family="JetBrains Mono, Consolas, monospace"
+    <text x="928"  y="181" text-anchor="middle" font-family="JetBrains Mono, Consolas, monospace"
           font-size="12" fill="#E0E7FF">svg</text>
   </g>
 </svg>
