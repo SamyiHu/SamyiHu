@@ -5,9 +5,9 @@
 </div>
 
 <p align="center">
-  <b>Build for the second year, not the second demo.</b><br/>
-  <i>Anyone can make the happy path work — character is what a tool does when the write fails.</i><br/>
-  <i>A tool that hides its failures is a tool that lies.</i>
+  <b>I build bridges between people and AI.</b><br/>
+  <i>Repetition is a tax on attention — a good tool is the refund.</i><br/>
+  <i>The goal was never to work harder; it is to hand the boring parts to something that never gets tired.</i>
 </p>
 
 <p align="center">
