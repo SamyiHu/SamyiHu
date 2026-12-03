@@ -1,13 +1,13 @@
 <div align="center">
 
-<img src="./assets/banner.jpg?v=3" alt="SamyiHu — embedded tooling, DSH plugins" width="100%" />
+<img src="./assets/banner.jpg?v=4" alt="SamyiHu" width="100%" />
 
 </div>
 
 <p align="center">
-  <b>I build bridges between people and AI.</b><br/>
-  <i>Repetition is a tax on attention — a good tool is the refund.</i><br/>
-  <i>The goal was never to work harder; it is to hand the boring parts to something that never gets tired.</i>
+  <b>Mostly I delete repetitive work.</b><br/>
+  <i>The tools are small on purpose: one job, done the same way every time, and a refusal when the request is wrong.</i><br/>
+  <i>It is not much. It adds up — an hour here, an hour there, given back to whoever is doing the thinking.</i>
 </p>
 
 <p align="center">
