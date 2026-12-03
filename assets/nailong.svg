@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="240" height="240" viewBox="0 0 240 240" role="img" aria-label="奶龙">
+  <defs>
+    <radialGradient id="skin" cx="35%" cy="24%" r="80%">
+      <stop offset="0%" stop-color="#FFE483"/>
+      <stop offset="60%" stop-color="#FFD64F"/>
+      <stop offset="100%" stop-color="#FFC53C"/>
+    </radialGradient>
+    <linearGradient id="horn" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FFC46B"/>
+      <stop offset="100%" stop-color="#FFA83A"/>
+    </linearGradient>
+    <radialGradient id="belly" cx="50%" cy="35%" r="70%">
+      <stop offset="0%" stop-color="#FFF9DC"/>
+      <stop offset="100%" stop-color="#FFEFB2"/>
+    </radialGradient>
+  </defs>
+
+  <style>
+    @keyframes bob { 0%, 100% { transform: translateY(0) } 50% { transform: translateY(-4px) } }
+    @keyframes blink { 0%, 92%, 100% { transform: scaleY(1) } 96% { transform: scaleY(.1) } }
+    .bob { animation: bob 3.6s ease-in-out infinite; }
+    .eye { animation: blink 5s ease-in-out infinite; transform-origin: center; transform-box: fill-box; }
+    @media (prefers-reduced-motion: reduce) { .bob, .eye { animation: none } }
+  </style>
+
+  <g class="bob">
+    <!-- tail -->
+    <path d="M172 200 q34 2 40 -30" fill="none" stroke="#F7C63F" stroke-width="15" stroke-linecap="round"/>
+
+    <!-- legs -->
+    <ellipse cx="96"  cy="222" rx="21" ry="13" fill="#F7C63F"/>
+    <ellipse cx="144" cy="222" rx="21" ry="13" fill="#F7C63F"/>
+
+    <!-- arms -->
+    <ellipse cx="60"  cy="178" rx="15" ry="23" fill="#F7C63F"/>
+    <ellipse cx="180" cy="178" rx="15" ry="23" fill="#F7C63F"/>
+
+    <!-- body -->
+    <ellipse cx="120" cy="178" rx="61" ry="52" fill="url(#skin)"/>
+    <ellipse cx="120" cy="186" rx="39" ry="35" fill="url(#belly)"/>
+
+    <!-- horns (behind the head, so only the tips show) -->
+    <ellipse cx="87"  cy="46" rx="15" ry="17" fill="url(#horn)"/>
+    <ellipse cx="153" cy="46" rx="15" ry="17" fill="url(#horn)"/>
+
+    <!-- head -->
+    <ellipse cx="120" cy="102" rx="78" ry="66" fill="url(#skin)"/>
+
+    <!-- face -->
+    <g class="eye">
+      <ellipse cx="96"  cy="96" rx="17" ry="20" fill="#FFFFFF"/>
+      <ellipse cx="144" cy="96" rx="17" ry="20" fill="#FFFFFF"/>
+      <circle  cx="97"  cy="99" r="9.5" fill="#2E2A26"/>
+      <circle  cx="145" cy="99" r="9.5" fill="#2E2A26"/>
+      <circle  cx="93"  cy="94" r="3.6" fill="#FFFFFF"/>
+      <circle  cx="141" cy="94" r="3.6" fill="#FFFFFF"/>
+    </g>
+    <ellipse cx="66"  cy="124" rx="15" ry="9" fill="#FF9EA2" opacity=".55"/>
+    <ellipse cx="174" cy="124" rx="15" ry="9" fill="#FF9EA2" opacity=".55"/>
+    <path d="M108 128 q12 11 24 0" fill="none" stroke="#3A322C" stroke-width="4.5" stroke-linecap="round"/>
+  </g>
+</svg>
