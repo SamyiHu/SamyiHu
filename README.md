@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./assets/banner.jpg?v=4" alt="SamyiHu" width="100%" />
+<img src="./assets/header.jpg" alt="SamyiHu" width="100%" />
 
 </div>
 
