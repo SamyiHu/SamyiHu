@@ -52,6 +52,14 @@
 
 <img src="https://streak-stats.demolab.com?user=SamyiHu&hide_border=true&theme=transparent&locale=zh_Hans&date_format=Y.n.j" alt="streak" />
 
+<br/><br/>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/SamyiHu/SamyiHu/output/github-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/SamyiHu/SamyiHu/output/github-snake.svg" />
+  <img alt="贡献图上的那条蛇" src="https://raw.githubusercontent.com/SamyiHu/SamyiHu/output/github-snake.svg" width="100%" />
+</picture>
+
 </div>
 
 ---
